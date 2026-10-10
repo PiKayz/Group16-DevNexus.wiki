@@ -9,8 +9,8 @@ This page records the planned division of work for the Group16-DevNexus populati
 | Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | Country reports (requirements 1–6) and World database connection (DB01) | 7 |
 | Htet Aung Lin | [40870386-HtetAungLin](https://github.com/40870386-HtetAungLin) | Developer | All-city reports (requirements 7–11) | 5 |
 | Hein Phyo | [Fineshit-fys](https://github.com/Fineshit-fys) | Developer | Capital city reports (requirements 17–22) | 6 |
-| Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Product Owner / Developer | Population breakdowns (requirements 23–25) and acceptance-criteria review | 3 |
-| Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Developer | Population totals (requirements 26–31) | 6 |
+| Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Developer | Population breakdowns (requirements 23–25) | 3 |
+| Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Product Owner / Developer | Population totals (requirements 26–31) and acceptance-criteria review | 6 |
 | Win Aung | [wina23490-spec](https://github.com/wina23490-spec) | Developer | Top N city reports (requirements 12–16) and language speaker report (requirement 32) | 6 |
 | **Total** | | | **32 report requirements + 1 database task** | **33** |
 
@@ -23,8 +23,8 @@ City reports are split between two members to balance implementation work. Task 
 - **Han Htal Sein:** Implement and verify country reports and the JDBC/World database connection; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
 - **Htet Aung Lin:** Implement all-city reports for world, continent, region, country and district, with descending population order and the required output columns.
 - **Hein Phyo:** Implement all-capital and Top N capital reports for world, continent and region using the country.Capital to city.ID relationship.
-- **Htet Aung Shine:** Implement continent, region and country population breakdowns with city/non-city totals and percentages; prioritise the Product Backlog and review acceptance criteria as Product Owner.
-- **Khaine Zaw Hein:** Implement population totals for world, continent, region, country, district and city; validate aggregation and ambiguous place names.
+- **Htet Aung Shine:** Implement continent, region and country population breakdowns with city/non-city totals and percentages.
+- **Khaine Zaw Hein:** Implement population totals for world, continent, region, country, district and city; validate aggregation and ambiguous place names; prioritise the Product Backlog and review acceptance criteria as Product Owner.
 - **Win Aung:** Implement Top N city reports for all five scopes and the combined Chinese, English, Hindi, Spanish and Arabic speaker report, including estimated speakers and world percentages.
 
 Every developer owns the relevant tests, code comments, output evidence and pull request for their tasks. Documentation and peer review are shared responsibilities; each pull request should be reviewed by another team member.
