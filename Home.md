@@ -1,0 +1,92 @@
+# Team Roles and Task Allocation
+
+This page records the planned division of work for the Group16-DevNexus population reporting project. It covers all 32 assessment requirements plus one database connection task. Ownership is a proposed working allocation for team planning, not evidence that a task has been completed or a contribution percentage has been agreed.
+
+## Group members and primary responsibilities
+
+| Member | GitHub account | Team role | Planned development ownership | Tasks |
+| --- | --- | --- | --- | ---: |
+| Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | Country reports (requirements 1–6) and World database connection (DB01) | 7 |
+| Htet Aung Lin | [40870386-HtetAungLin](https://github.com/40870386-HtetAungLin) | Developer | All-city reports (requirements 7–11) | 5 |
+| Hein Phyo | [Fineshit-fys](https://github.com/Fineshit-fys) | Developer | Capital city reports (requirements 17–22) | 6 |
+| Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Product Owner / Developer | Population breakdowns (requirements 23–25) and acceptance-criteria review | 3 |
+| Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Developer | Population totals (requirements 26–31) | 6 |
+| Win Aung | [wina23490-spec](https://github.com/wina23490-spec) | Developer | Top N city reports (requirements 12–16) and language speaker report (requirement 32) | 6 |
+| **Total** | | | **32 report requirements + 1 database task** | **33** |
+
+Htet Aung Lin's collaborator account is `40870386-HtetAungLin`; HtetAungLin is the display name shown in the supplied collaborator list. Win Aung's invitation was pending in that screenshot; repository write access must be available before pushing work.
+
+City reports are split between two members to balance implementation work. Task counts do not represent contribution percentages or equal effort. The team should review this allocation together at sprint planning and update it when responsibilities change.
+
+## Responsibility details
+
+- **Han Htal Sein:** Implement and verify country reports and the JDBC/World database connection; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
+- **Htet Aung Lin:** Implement all-city reports for world, continent, region, country and district, with descending population order and the required output columns.
+- **Hein Phyo:** Implement all-capital and Top N capital reports for world, continent and region using the country.Capital to city.ID relationship.
+- **Htet Aung Shine:** Implement continent, region and country population breakdowns with city/non-city totals and percentages; prioritise the Product Backlog and review acceptance criteria as Product Owner.
+- **Khaine Zaw Hein:** Implement population totals for world, continent, region, country, district and city; validate aggregation and ambiguous place names.
+- **Win Aung:** Implement Top N city reports for all five scopes and the combined Chinese, English, Hindi, Spanish and Arabic speaker report, including estimated speakers and world percentages.
+
+Every developer owns the relevant tests, code comments, output evidence and pull request for their tasks. Documentation and peer review are shared responsibilities; each pull request should be reviewed by another team member.
+
+## Requirement, issue and branch mapping
+
+The branch names below are the planned work branches. This page does not assert that they have been created or pushed. Update a work branch from the latest develop when implementation begins.
+
+| Requirement | Report task | Issue | Planned owner | Branch |
+| --- | --- | --- | --- | --- |
+| 1 | country reports — all world | [#39](https://github.com/PiKayz/Group16-DevNexus/issues/39) | Han Htal Sein | `feature/country-reports/all-world` |
+| 2 | country reports — all continent | [#40](https://github.com/PiKayz/Group16-DevNexus/issues/40) | Han Htal Sein | `feature/country-reports/all-continent` |
+| 3 | country reports — all region | [#41](https://github.com/PiKayz/Group16-DevNexus/issues/41) | Han Htal Sein | `feature/country-reports/all-region` |
+| 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Han Htal Sein | `feature/country-reports/top-n-world` |
+| 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Han Htal Sein | `feature/country-reports/top-n-continent` |
+| 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Han Htal Sein | `feature/country-reports/top-n-region` |
+| 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports/all-world` |
+| 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports/all-continent` |
+| 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports/all-region` |
+| 10 | city reports — all country | [#47](https://github.com/PiKayz/Group16-DevNexus/issues/47) | Htet Aung Lin | `feature/city-reports/all-country` |
+| 11 | city reports — all district | [#49](https://github.com/PiKayz/Group16-DevNexus/issues/49) | Htet Aung Lin | `feature/city-reports/all-district` |
+| 12 | city reports — top n world | [#50](https://github.com/PiKayz/Group16-DevNexus/issues/50) | Win Aung | `feature/city-reports/top-n-world` |
+| 13 | city reports — top n continent | [#51](https://github.com/PiKayz/Group16-DevNexus/issues/51) | Win Aung | `feature/city-reports/top-n-continent` |
+| 14 | city reports — top n region | [#52](https://github.com/PiKayz/Group16-DevNexus/issues/52) | Win Aung | `feature/city-reports/top-n-region` |
+| 15 | city reports — top n country | [#53](https://github.com/PiKayz/Group16-DevNexus/issues/53) | Win Aung | `feature/city-reports/top-n-country` |
+| 16 | city reports — top n district | [#54](https://github.com/PiKayz/Group16-DevNexus/issues/54) | Win Aung | `feature/city-reports/top-n-district` |
+| 17 | capital reports — all world | [#55](https://github.com/PiKayz/Group16-DevNexus/issues/55) | Hein Phyo | `feature/capital-reports/all-world` |
+| 18 | capital reports — all continent | [#56](https://github.com/PiKayz/Group16-DevNexus/issues/56) | Hein Phyo | `feature/capital-reports/all-continent` |
+| 19 | capital reports — all region | [#57](https://github.com/PiKayz/Group16-DevNexus/issues/57) | Hein Phyo | `feature/capital-reports/all-region` |
+| 20 | capital reports — top n world | [#58](https://github.com/PiKayz/Group16-DevNexus/issues/58) | Hein Phyo | `feature/capital-reports/top-n-world` |
+| 21 | capital reports — top n continent | [#59](https://github.com/PiKayz/Group16-DevNexus/issues/59) | Hein Phyo | `feature/capital-reports/top-n-continent` |
+| 22 | capital reports — top n region | [#60](https://github.com/PiKayz/Group16-DevNexus/issues/60) | Hein Phyo | `feature/capital-reports/top-n-region` |
+| 23 | population breakdowns — continent | [#61](https://github.com/PiKayz/Group16-DevNexus/issues/61) | Htet Aung Shine | `feature/population-breakdowns/continent` |
+| 24 | population breakdowns — region | [#62](https://github.com/PiKayz/Group16-DevNexus/issues/62) | Htet Aung Shine | `feature/population-breakdowns/region` |
+| 25 | population breakdowns — country | [#63](https://github.com/PiKayz/Group16-DevNexus/issues/63) | Htet Aung Shine | `feature/population-breakdowns/country` |
+| 26 | population totals — world | [#64](https://github.com/PiKayz/Group16-DevNexus/issues/64) | Khaine Zaw Hein | `feature/population-totals/world` |
+| 27 | population totals — continent | [#65](https://github.com/PiKayz/Group16-DevNexus/issues/65) | Khaine Zaw Hein | `feature/population-totals/continent` |
+| 28 | population totals — region | [#66](https://github.com/PiKayz/Group16-DevNexus/issues/66) | Khaine Zaw Hein | `feature/population-totals/region` |
+| 29 | population totals — country | [#67](https://github.com/PiKayz/Group16-DevNexus/issues/67) | Khaine Zaw Hein | `feature/population-totals/country` |
+| 30 | population totals — district | [#68](https://github.com/PiKayz/Group16-DevNexus/issues/68) | Khaine Zaw Hein | `feature/population-totals/district` |
+| 31 | population totals — city | [#69](https://github.com/PiKayz/Group16-DevNexus/issues/69) | Khaine Zaw Hein | `feature/population-totals/city` |
+| 32 | language reports — speaker populations | [#70](https://github.com/PiKayz/Group16-DevNexus/issues/70) | Win Aung | `feature/language-reports/speaker-populations` |
+
+**Requirement 32** is one combined language report covering Chinese, English, Hindi, Spanish and Arabic, sorted by estimated speakers from largest to smallest with the percentage of world population.
+
+## Database connection task
+
+| Task | Issue | Planned owner | Purpose |
+| --- | --- | --- | --- |
+| DB01 — Connect application to the World database | [#71](https://github.com/PiKayz/Group16-DevNexus/issues/71) | Han Htal Sein | Provide reliable JDBC access to MySQL World data for all 32 reports. |
+
+DB01 is a technical enabler, not an additional assessment report requirement. Verify database initialisation, configurable connection settings, bounded readiness retries, successful queries, failure exit codes and resource cleanup. All report tasks depend on a working database connection.
+
+## Product Backlog and Kanban workflow
+
+Use the [GitHub Project](https://github.com/users/PiKayz/projects/1) for the Product Backlog and Kanban Board.
+
+1. **Backlog:** The task is identified and awaits prioritisation.
+2. **Todo:** The team agrees its owner, sprint, acceptance criteria and planned dates.
+3. **In Progress:** Implementation or testing is actively underway.
+4. **Done:** Acceptance criteria are met, relevant tests and CI pass, another member reviews the pull request, the work is merged into develop and output evidence is recorded.
+
+Record the actual start and end dates on the Project. Sprint assignments and dates are to be agreed by the team, rather than inferred from this allocation. Keep Wiki ownership, issue Assignees and Project status consistent when the team confirms or changes ownership.
+
+This page contains a work plan only. Completed features and individual contribution percentages must be supported by commits, reviewed pull requests, tests and assessment evidence.
