@@ -31,42 +31,53 @@ Every developer owns the relevant tests, code comments, output evidence and pull
 
 ## Requirement, issue and branch mapping
 
-The branch names below are the planned work branches. This page does not assert that they have been created or pushed. Update a work branch from the latest develop when implementation begins.
+The 32 report requirements are implemented across six category feature branches, which exist on GitHub. Multiple report issues share the same category branch. Update each branch with the latest develop before implementation begins.
+
+| Feature branch | Requirements |
+| --- | --- |
+| `feature/country-reports` | 1–6 |
+| `feature/city-reports` | 7–16 |
+| `feature/capital-reports` | 17–22 |
+| `feature/population-breakdowns` | 23–25 |
+| `feature/population-totals` | 26–31 |
+| `feature/language-reports` | 32 |
+
+Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch. Link each pull request to the relevant report issues.
 
 | Requirement | Report task | Issue | Planned owner | Branch |
 | --- | --- | --- | --- | --- |
-| 1 | country reports — all world | [#39](https://github.com/PiKayz/Group16-DevNexus/issues/39) | Han Htal Sein | `feature/country-reports/all-world` |
-| 2 | country reports — all continent | [#40](https://github.com/PiKayz/Group16-DevNexus/issues/40) | Han Htal Sein | `feature/country-reports/all-continent` |
-| 3 | country reports — all region | [#41](https://github.com/PiKayz/Group16-DevNexus/issues/41) | Han Htal Sein | `feature/country-reports/all-region` |
-| 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Han Htal Sein | `feature/country-reports/top-n-world` |
-| 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Han Htal Sein | `feature/country-reports/top-n-continent` |
-| 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Han Htal Sein | `feature/country-reports/top-n-region` |
-| 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports/all-world` |
-| 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports/all-continent` |
-| 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports/all-region` |
-| 10 | city reports — all country | [#47](https://github.com/PiKayz/Group16-DevNexus/issues/47) | Htet Aung Lin | `feature/city-reports/all-country` |
-| 11 | city reports — all district | [#49](https://github.com/PiKayz/Group16-DevNexus/issues/49) | Htet Aung Lin | `feature/city-reports/all-district` |
-| 12 | city reports — top n world | [#50](https://github.com/PiKayz/Group16-DevNexus/issues/50) | Win Aung | `feature/city-reports/top-n-world` |
-| 13 | city reports — top n continent | [#51](https://github.com/PiKayz/Group16-DevNexus/issues/51) | Win Aung | `feature/city-reports/top-n-continent` |
-| 14 | city reports — top n region | [#52](https://github.com/PiKayz/Group16-DevNexus/issues/52) | Win Aung | `feature/city-reports/top-n-region` |
-| 15 | city reports — top n country | [#53](https://github.com/PiKayz/Group16-DevNexus/issues/53) | Win Aung | `feature/city-reports/top-n-country` |
-| 16 | city reports — top n district | [#54](https://github.com/PiKayz/Group16-DevNexus/issues/54) | Win Aung | `feature/city-reports/top-n-district` |
-| 17 | capital reports — all world | [#55](https://github.com/PiKayz/Group16-DevNexus/issues/55) | Hein Phyo | `feature/capital-reports/all-world` |
-| 18 | capital reports — all continent | [#56](https://github.com/PiKayz/Group16-DevNexus/issues/56) | Hein Phyo | `feature/capital-reports/all-continent` |
-| 19 | capital reports — all region | [#57](https://github.com/PiKayz/Group16-DevNexus/issues/57) | Hein Phyo | `feature/capital-reports/all-region` |
-| 20 | capital reports — top n world | [#58](https://github.com/PiKayz/Group16-DevNexus/issues/58) | Hein Phyo | `feature/capital-reports/top-n-world` |
-| 21 | capital reports — top n continent | [#59](https://github.com/PiKayz/Group16-DevNexus/issues/59) | Hein Phyo | `feature/capital-reports/top-n-continent` |
-| 22 | capital reports — top n region | [#60](https://github.com/PiKayz/Group16-DevNexus/issues/60) | Hein Phyo | `feature/capital-reports/top-n-region` |
-| 23 | population breakdowns — continent | [#61](https://github.com/PiKayz/Group16-DevNexus/issues/61) | Htet Aung Shine | `feature/population-breakdowns/continent` |
-| 24 | population breakdowns — region | [#62](https://github.com/PiKayz/Group16-DevNexus/issues/62) | Htet Aung Shine | `feature/population-breakdowns/region` |
-| 25 | population breakdowns — country | [#63](https://github.com/PiKayz/Group16-DevNexus/issues/63) | Htet Aung Shine | `feature/population-breakdowns/country` |
-| 26 | population totals — world | [#64](https://github.com/PiKayz/Group16-DevNexus/issues/64) | Khaine Zaw Hein | `feature/population-totals/world` |
-| 27 | population totals — continent | [#65](https://github.com/PiKayz/Group16-DevNexus/issues/65) | Khaine Zaw Hein | `feature/population-totals/continent` |
-| 28 | population totals — region | [#66](https://github.com/PiKayz/Group16-DevNexus/issues/66) | Khaine Zaw Hein | `feature/population-totals/region` |
-| 29 | population totals — country | [#67](https://github.com/PiKayz/Group16-DevNexus/issues/67) | Khaine Zaw Hein | `feature/population-totals/country` |
-| 30 | population totals — district | [#68](https://github.com/PiKayz/Group16-DevNexus/issues/68) | Khaine Zaw Hein | `feature/population-totals/district` |
-| 31 | population totals — city | [#69](https://github.com/PiKayz/Group16-DevNexus/issues/69) | Khaine Zaw Hein | `feature/population-totals/city` |
-| 32 | language reports — speaker populations | [#70](https://github.com/PiKayz/Group16-DevNexus/issues/70) | Win Aung | `feature/language-reports/speaker-populations` |
+| 1 | country reports — all world | [#39](https://github.com/PiKayz/Group16-DevNexus/issues/39) | Han Htal Sein | `feature/country-reports` |
+| 2 | country reports — all continent | [#40](https://github.com/PiKayz/Group16-DevNexus/issues/40) | Han Htal Sein | `feature/country-reports` |
+| 3 | country reports — all region | [#41](https://github.com/PiKayz/Group16-DevNexus/issues/41) | Han Htal Sein | `feature/country-reports` |
+| 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Han Htal Sein | `feature/country-reports` |
+| 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Han Htal Sein | `feature/country-reports` |
+| 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Han Htal Sein | `feature/country-reports` |
+| 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports` |
+| 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports` |
+| 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports` |
+| 10 | city reports — all country | [#47](https://github.com/PiKayz/Group16-DevNexus/issues/47) | Htet Aung Lin | `feature/city-reports` |
+| 11 | city reports — all district | [#49](https://github.com/PiKayz/Group16-DevNexus/issues/49) | Htet Aung Lin | `feature/city-reports` |
+| 12 | city reports — top n world | [#50](https://github.com/PiKayz/Group16-DevNexus/issues/50) | Win Aung | `feature/city-reports` |
+| 13 | city reports — top n continent | [#51](https://github.com/PiKayz/Group16-DevNexus/issues/51) | Win Aung | `feature/city-reports` |
+| 14 | city reports — top n region | [#52](https://github.com/PiKayz/Group16-DevNexus/issues/52) | Win Aung | `feature/city-reports` |
+| 15 | city reports — top n country | [#53](https://github.com/PiKayz/Group16-DevNexus/issues/53) | Win Aung | `feature/city-reports` |
+| 16 | city reports — top n district | [#54](https://github.com/PiKayz/Group16-DevNexus/issues/54) | Win Aung | `feature/city-reports` |
+| 17 | capital reports — all world | [#55](https://github.com/PiKayz/Group16-DevNexus/issues/55) | Hein Phyo | `feature/capital-reports` |
+| 18 | capital reports — all continent | [#56](https://github.com/PiKayz/Group16-DevNexus/issues/56) | Hein Phyo | `feature/capital-reports` |
+| 19 | capital reports — all region | [#57](https://github.com/PiKayz/Group16-DevNexus/issues/57) | Hein Phyo | `feature/capital-reports` |
+| 20 | capital reports — top n world | [#58](https://github.com/PiKayz/Group16-DevNexus/issues/58) | Hein Phyo | `feature/capital-reports` |
+| 21 | capital reports — top n continent | [#59](https://github.com/PiKayz/Group16-DevNexus/issues/59) | Hein Phyo | `feature/capital-reports` |
+| 22 | capital reports — top n region | [#60](https://github.com/PiKayz/Group16-DevNexus/issues/60) | Hein Phyo | `feature/capital-reports` |
+| 23 | population breakdowns — continent | [#61](https://github.com/PiKayz/Group16-DevNexus/issues/61) | Htet Aung Shine | `feature/population-breakdowns` |
+| 24 | population breakdowns — region | [#62](https://github.com/PiKayz/Group16-DevNexus/issues/62) | Htet Aung Shine | `feature/population-breakdowns` |
+| 25 | population breakdowns — country | [#63](https://github.com/PiKayz/Group16-DevNexus/issues/63) | Htet Aung Shine | `feature/population-breakdowns` |
+| 26 | population totals — world | [#64](https://github.com/PiKayz/Group16-DevNexus/issues/64) | Khaine Zaw Hein | `feature/population-totals` |
+| 27 | population totals — continent | [#65](https://github.com/PiKayz/Group16-DevNexus/issues/65) | Khaine Zaw Hein | `feature/population-totals` |
+| 28 | population totals — region | [#66](https://github.com/PiKayz/Group16-DevNexus/issues/66) | Khaine Zaw Hein | `feature/population-totals` |
+| 29 | population totals — country | [#67](https://github.com/PiKayz/Group16-DevNexus/issues/67) | Khaine Zaw Hein | `feature/population-totals` |
+| 30 | population totals — district | [#68](https://github.com/PiKayz/Group16-DevNexus/issues/68) | Khaine Zaw Hein | `feature/population-totals` |
+| 31 | population totals — city | [#69](https://github.com/PiKayz/Group16-DevNexus/issues/69) | Khaine Zaw Hein | `feature/population-totals` |
+| 32 | language reports — speaker populations | [#70](https://github.com/PiKayz/Group16-DevNexus/issues/70) | Win Aung | `feature/language-reports` |
 
 **Requirement 32** is one combined language report covering Chinese, English, Hindi, Spanish and Arabic, sorted by estimated speakers from largest to smallest with the percentage of world population.
 
