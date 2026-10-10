@@ -89,6 +89,41 @@ Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch.
 
 DB01 is a technical enabler, not an additional assessment report requirement. Verify database initialisation, configurable connection settings, bounded readiness retries, successful queries, failure exit codes and resource cleanup. All report tasks depend on a working database connection.
 
+## Branch permissions and pull request policy
+
+Han Htal Sein (`PiKayz`) is the repository controller and final merge operator. Khaine Zaw Hein remains Product Owner and reviews backlog priorities and acceptance criteria.
+
+| Feature branch | Assigned developers | Currently permitted to update |
+| --- | --- | --- |
+| `feature/country-reports` | Han Htal Sein | PiKayz |
+| `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin and PiKayz; Win Aung pending invitation acceptance |
+| `feature/capital-reports` | Hein Phyo | Fineshit-fys and PiKayz |
+| `feature/population-breakdowns` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
+| `feature/population-totals` | Khaine Zaw Hein | KhaineZawHein and PiKayz |
+| `feature/language-reports` | Win Aung | PiKayz temporarily; Win Aung pending invitation acceptance |
+
+**Pending access:** GitHub shows `wina23490-spec` as Pending Invite. Once Win Aung accepts, Han must add that account to the city-reports and language-reports ownership rulesets. A ruleset bypass does not itself grant repository write access.
+
+### Rules enforced by GitHub
+
+- Six active ownership rulesets restrict updates of each category branch to its permitted developers and Han.
+- A separate rule blocks deletion and force pushes on all six feature branches, including for their owners.
+- `main`, `develop` and `release` require a Pull Request and at least one approving review. New reviewable commits dismiss stale approvals, and review conversations must be resolved.
+- A separate merge-control rule restricts updates of those three integration branches to PiKayz, with bypass allowed for Pull Requests only. Han must use the PR merge flow; direct command-line pushes are blocked.
+- The mandatory PR/review rule has no bypass actors. Han's permission in the merge-control rule does not bypass the separate review rule. Force pushes and deletion of the integration branches are blocked.
+
+### Before requesting a merge
+
+1. Work on the assigned feature branch and coordinate with the other developer if the city branch is shared.
+2. Update from the latest develop, run the relevant tests and Docker Compose, and push the feature branch.
+3. Open a Pull Request with base `develop` and compare set to the feature branch. For release changes, Han coordinates the PRs between develop, release and main.
+4. Include the report requirements, linked issues, changes made, test results and output evidence in the PR description. Request review from `PiKayz` for another member's PR.
+5. Wait for Han's review and resolve requested changes. Khaine Zaw Hein checks acceptance criteria where needed. Do not merge your own PR into the integration branches.
+6. Han checks the diff, tests, CI results and approval, then performs the merge in GitHub. When Han authors the PR, another collaborator must provide the approving review, because an author cannot approve their own PR.
+7. Record the merged PR and evidence in the relevant issues and update the Project status to Done when acceptance criteria are met.
+
+CI success is a team merge checklist requirement; a required status-check rule has not been configured. GitHub enforces one approving review, while the team workflow assigns Han as reviewer and final merge controller.
+
 ## Product Backlog and Kanban workflow
 
 Use the [GitHub Project](https://github.com/users/PiKayz/projects/1) for the Product Backlog and Kanban Board.
