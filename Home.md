@@ -6,10 +6,10 @@ This page records the planned division of work for the Group16-DevNexus populati
 
 | Member | GitHub account | Team role | Planned development ownership | Tasks |
 | --- | --- | --- | --- | ---: |
-| Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | Country reports (requirements 1–6) and World database connection (DB01) | 7 |
+| Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | World database connection (DB01), repository control and merge coordination | 1 |
 | Htet Aung Lin | [40870386-HtetAungLin](https://github.com/40870386-HtetAungLin) | Developer | All-city reports (requirements 7–11) | 5 |
 | Hein Phyo | [Fineshit-fys](https://github.com/Fineshit-fys) | Developer | Capital city reports (requirements 17–22) | 6 |
-| Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Developer | Population breakdowns (requirements 23–25) | 3 |
+| Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Developer | Country reports (requirements 1–6) and population breakdowns (requirements 23–25) | 9 |
 | Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Product Owner / Developer | Population totals (requirements 26–31) and acceptance-criteria review | 6 |
 | Win Aung | [wina23490-spec](https://github.com/wina23490-spec) | Developer | Top N city reports (requirements 12–16) and language speaker report (requirement 32) | 6 |
 | **Total** | | | **32 report requirements + 1 database task** | **33** |
@@ -20,10 +20,10 @@ City reports are split between two members to balance implementation work. Task 
 
 ## Responsibility details
 
-- **Han Htal Sein:** Implement and verify country reports and the JDBC/World database connection; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
+- **Han Htal Sein:** Implement and verify the JDBC/World database connection; control the repository and final PR merges; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
 - **Htet Aung Lin:** Implement all-city reports for world, continent, region, country and district, with descending population order and the required output columns.
 - **Hein Phyo:** Implement all-capital and Top N capital reports for world, continent and region using the country.Capital to city.ID relationship.
-- **Htet Aung Shine:** Implement continent, region and country population breakdowns with city/non-city totals and percentages.
+- **Htet Aung Shine:** Implement all-country and Top N country reports for world, continent and region (requirements 1–6), with all required columns and descending population order; implement continent, region and country population breakdowns with city/non-city totals and percentages (requirements 23–25).
 - **Khaine Zaw Hein:** Implement population totals for world, continent, region, country, district and city; validate aggregation and ambiguous place names; prioritise the Product Backlog and review acceptance criteria as Product Owner.
 - **Win Aung:** Implement Top N city reports for all five scopes and the combined Chinese, English, Hindi, Spanish and Arabic speaker report, including estimated speakers and world percentages.
 
@@ -46,12 +46,12 @@ Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch.
 
 | Requirement | Report task | Issue | Planned owner | Branch |
 | --- | --- | --- | --- | --- |
-| 1 | country reports — all world | [#39](https://github.com/PiKayz/Group16-DevNexus/issues/39) | Han Htal Sein | `feature/country-reports` |
-| 2 | country reports — all continent | [#40](https://github.com/PiKayz/Group16-DevNexus/issues/40) | Han Htal Sein | `feature/country-reports` |
-| 3 | country reports — all region | [#41](https://github.com/PiKayz/Group16-DevNexus/issues/41) | Han Htal Sein | `feature/country-reports` |
-| 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Han Htal Sein | `feature/country-reports` |
-| 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Han Htal Sein | `feature/country-reports` |
-| 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Han Htal Sein | `feature/country-reports` |
+| 1 | country reports — all world | [#39](https://github.com/PiKayz/Group16-DevNexus/issues/39) | Htet Aung Shine | `feature/country-reports` |
+| 2 | country reports — all continent | [#40](https://github.com/PiKayz/Group16-DevNexus/issues/40) | Htet Aung Shine | `feature/country-reports` |
+| 3 | country reports — all region | [#41](https://github.com/PiKayz/Group16-DevNexus/issues/41) | Htet Aung Shine | `feature/country-reports` |
+| 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Htet Aung Shine | `feature/country-reports` |
+| 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Htet Aung Shine | `feature/country-reports` |
+| 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Htet Aung Shine | `feature/country-reports` |
 | 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports` |
 | 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports` |
 | 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports` |
@@ -95,7 +95,7 @@ Han Htal Sein (`PiKayz`) is the repository controller and final merge operator. 
 
 | Feature branch | Assigned developers | Currently permitted to update |
 | --- | --- | --- |
-| `feature/country-reports` | Han Htal Sein | PiKayz |
+| `feature/country-reports` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
 | `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin and PiKayz; Win Aung pending invitation acceptance |
 | `feature/capital-reports` | Hein Phyo | Fineshit-fys and PiKayz |
 | `feature/population-breakdowns` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
