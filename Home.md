@@ -6,11 +6,11 @@ This page records the planned division of work for the Group16-DevNexus populati
 
 | Member | GitHub account | Team role | Planned development ownership | Tasks |
 | --- | --- | --- | --- | ---: |
-| Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | World database connection (DB01), repository control and merge coordination | 1 |
+| Han Htal Sein | [PiKayz](https://github.com/PiKayz) | Scrum Master / Developer | Population totals (requirements 26–31), World database connection (DB01), repository control and merge coordination | 7 |
 | Htet Aung Lin | [40870386-HtetAungLin](https://github.com/40870386-HtetAungLin) | Developer | All-city reports (requirements 7–11) | 5 |
 | Hein Phyo | [Fineshit-fys](https://github.com/Fineshit-fys) | Developer | Capital city reports (requirements 17–22) | 6 |
 | Htet Aung Shine | [htetaungshine572005-pixel](https://github.com/htetaungshine572005-pixel) | Developer | Country reports (requirements 1–6) and population breakdowns (requirements 23–25) | 9 |
-| Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Product Owner / Developer | Population totals (requirements 26–31) and acceptance-criteria review | 6 |
+| Khaine Zaw Hein | [KhaineZawHein](https://github.com/KhaineZawHein) | Product Owner / Developer | Product Backlog prioritisation and acceptance-criteria review | 0 |
 | Win Aung | [wina23490-spec](https://github.com/wina23490-spec) | Developer | Top N city reports (requirements 12–16) and language speaker report (requirement 32) | 6 |
 | **Total** | | | **32 report requirements + 1 database task** | **33** |
 
@@ -20,11 +20,11 @@ City reports are split between two members to balance implementation work. Task 
 
 ## Responsibility details
 
-- **Han Htal Sein:** Implement and verify the JDBC/World database connection; control the repository and final PR merges; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
+- **Han Htal Sein:** Implement population totals for world, continent, region, country, district and city (requirements 26–31); validate aggregation and ambiguous place names; implement and verify the JDBC/World database connection; control the repository and final PR merges; coordinate Scrum activities, remove blockers, and support Docker Compose and CI troubleshooting.
 - **Htet Aung Lin:** Implement all-city reports for world, continent, region, country and district, with descending population order and the required output columns.
 - **Hein Phyo:** Implement all-capital and Top N capital reports for world, continent and region using the country.Capital to city.ID relationship.
 - **Htet Aung Shine:** Implement all-country and Top N country reports for world, continent and region (requirements 1–6), with all required columns and descending population order; implement continent, region and country population breakdowns with city/non-city totals and percentages (requirements 23–25).
-- **Khaine Zaw Hein:** Implement population totals for world, continent, region, country, district and city; validate aggregation and ambiguous place names; prioritise the Product Backlog and review acceptance criteria as Product Owner.
+- **Khaine Zaw Hein:** Prioritise the Product Backlog and review acceptance criteria as Product Owner; coordinate acceptance review and support peer review.
 - **Win Aung:** Implement Top N city reports for all five scopes and the combined Chinese, English, Hindi, Spanish and Arabic speaker report, including estimated speakers and world percentages.
 
 Every developer owns the relevant tests, code comments, output evidence and pull request for their tasks. Documentation and peer review are shared responsibilities; each pull request should be reviewed by another team member.
@@ -71,12 +71,12 @@ Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch.
 | 23 | population breakdowns — continent | [#61](https://github.com/PiKayz/Group16-DevNexus/issues/61) | Htet Aung Shine | `feature/population-breakdowns` |
 | 24 | population breakdowns — region | [#62](https://github.com/PiKayz/Group16-DevNexus/issues/62) | Htet Aung Shine | `feature/population-breakdowns` |
 | 25 | population breakdowns — country | [#63](https://github.com/PiKayz/Group16-DevNexus/issues/63) | Htet Aung Shine | `feature/population-breakdowns` |
-| 26 | population totals — world | [#64](https://github.com/PiKayz/Group16-DevNexus/issues/64) | Khaine Zaw Hein | `feature/population-totals` |
-| 27 | population totals — continent | [#65](https://github.com/PiKayz/Group16-DevNexus/issues/65) | Khaine Zaw Hein | `feature/population-totals` |
-| 28 | population totals — region | [#66](https://github.com/PiKayz/Group16-DevNexus/issues/66) | Khaine Zaw Hein | `feature/population-totals` |
-| 29 | population totals — country | [#67](https://github.com/PiKayz/Group16-DevNexus/issues/67) | Khaine Zaw Hein | `feature/population-totals` |
-| 30 | population totals — district | [#68](https://github.com/PiKayz/Group16-DevNexus/issues/68) | Khaine Zaw Hein | `feature/population-totals` |
-| 31 | population totals — city | [#69](https://github.com/PiKayz/Group16-DevNexus/issues/69) | Khaine Zaw Hein | `feature/population-totals` |
+| 26 | population totals — world | [#64](https://github.com/PiKayz/Group16-DevNexus/issues/64) | Han Htal Sein | `feature/population-totals` |
+| 27 | population totals — continent | [#65](https://github.com/PiKayz/Group16-DevNexus/issues/65) | Han Htal Sein | `feature/population-totals` |
+| 28 | population totals — region | [#66](https://github.com/PiKayz/Group16-DevNexus/issues/66) | Han Htal Sein | `feature/population-totals` |
+| 29 | population totals — country | [#67](https://github.com/PiKayz/Group16-DevNexus/issues/67) | Han Htal Sein | `feature/population-totals` |
+| 30 | population totals — district | [#68](https://github.com/PiKayz/Group16-DevNexus/issues/68) | Han Htal Sein | `feature/population-totals` |
+| 31 | population totals — city | [#69](https://github.com/PiKayz/Group16-DevNexus/issues/69) | Han Htal Sein | `feature/population-totals` |
 | 32 | language reports — speaker populations | [#70](https://github.com/PiKayz/Group16-DevNexus/issues/70) | Win Aung | `feature/language-reports` |
 
 **Requirement 32** is one combined language report covering Chinese, English, Hindi, Spanish and Arabic, sorted by estimated speakers from largest to smallest with the percentage of world population.
@@ -99,7 +99,7 @@ Han Htal Sein (`PiKayz`) is the repository controller and final merge operator. 
 | `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin and PiKayz; Win Aung pending invitation acceptance |
 | `feature/capital-reports` | Hein Phyo | Fineshit-fys and PiKayz |
 | `feature/population-breakdowns` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
-| `feature/population-totals` | Khaine Zaw Hein | KhaineZawHein and PiKayz |
+| `feature/population-totals` | Han Htal Sein | PiKayz |
 | `feature/language-reports` | Win Aung | PiKayz temporarily; Win Aung pending invitation acceptance |
 
 **Pending access:** GitHub shows `wina23490-spec` as Pending Invite. Once Win Aung accepts, Han must add that account to the city-reports and language-reports ownership rulesets. A ruleset bypass does not itself grant repository write access.
