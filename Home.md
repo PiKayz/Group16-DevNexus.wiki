@@ -14,7 +14,7 @@ This page records the planned division of work for the Group16-DevNexus populati
 | Win Aung | [wina23490-spec](https://github.com/wina23490-spec) | Developer | Top N city reports (requirements 12–16) and language speaker report (requirement 32) | 6 |
 | **Total** | | | **32 report requirements + 1 database task** | **33** |
 
-Htet Aung Lin's collaborator account is `40870386-HtetAungLin`; HtetAungLin is the display name shown in the supplied collaborator list. Win Aung's invitation was pending in that screenshot; repository write access must be available before pushing work.
+Htet Aung Lin's collaborator account is `40870386-HtetAungLin`; HtetAungLin is the display name shown in the supplied collaborator list. Win Aung (`wina23490-spec`) has repository write access and can work on his assigned feature branches.
 
 City reports are split between two members to balance implementation work. Task counts do not represent contribution percentages or equal effort. The team should review this allocation together at sprint planning and update it when responsibilities change.
 
@@ -96,13 +96,13 @@ Han Htal Sein (`PiKayz`) is the repository controller and final merge operator. 
 | Feature branch | Assigned developers | Currently permitted to update |
 | --- | --- | --- |
 | `feature/country-reports` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
-| `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin and PiKayz; Win Aung pending invitation acceptance |
+| `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin, wina23490-spec and PiKayz |
 | `feature/capital-reports` | Hein Phyo | Fineshit-fys and PiKayz |
 | `feature/population-breakdowns` | Han Htal Sein | PiKayz |
 | `feature/population-totals` | Khaine Zaw Hein | KhaineZawHein and PiKayz |
-| `feature/language-reports` | Win Aung | PiKayz temporarily; Win Aung pending invitation acceptance |
+| `feature/language-reports` | Win Aung | wina23490-spec and PiKayz |
 
-**Pending access:** GitHub shows `wina23490-spec` as Pending Invite. Once Win Aung accepts, Han must add that account to the city-reports and language-reports ownership rulesets. A ruleset bypass does not itself grant repository write access.
+**Win Aung access confirmed:** `wina23490-spec` has repository write access and is permitted to update `feature/city-reports` and `feature/language-reports`. Requirements 12–16 (issues #50–54) and requirement 32 (issue #70) are assigned to that account. Han retains repository control and final PR merge permission.
 
 ### Rules enforced by GitHub
 
