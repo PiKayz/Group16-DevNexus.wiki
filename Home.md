@@ -31,18 +31,19 @@ Every developer owns the relevant tests, code comments, output evidence and pull
 
 ## Requirement, issue and branch mapping
 
-The 32 report requirements are implemented across six category feature branches, which exist on GitHub. Multiple report issues share the same category branch. Update each branch with the latest develop before implementation begins.
+The 32 report requirements are allocated across report categories. Htet Aung Lin and Win Aung use separate city-report branches. Multiple report issues may share a branch. Update each working branch with the latest develop before starting new work. Branch existence and task ownership do not mean that all reports are complete.
 
 | Feature branch | Requirements |
 | --- | --- |
 | `feature/country-reports` | 1–6 |
-| `feature/city-reports` | 7–16 |
+| `feature/city-reports-htet-aung-lin` | 7–11 |
+| `feature/city-reports-win-aung` | 12–16 |
 | `feature/capital-reports` | 17–22 |
 | `feature/population-breakdowns` | 23–25 |
 | `feature/population-totals` | 26–31 |
 | `feature/language-reports` | 32 |
 
-Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch. Link each pull request to the relevant report issues.
+Htet Aung Lin and Win Aung work on their separate branches and coordinate changes to CityReports.java and Main.java during integration. The original feature/city-reports branch remains a legacy category branch. Link each pull request to the relevant report issues.
 
 | Requirement | Report task | Issue | Planned owner | Branch |
 | --- | --- | --- | --- | --- |
@@ -52,16 +53,16 @@ Htet Aung Lin and Win Aung coordinate changes on the shared city-reports branch.
 | 4 | country reports — top n world | [#42](https://github.com/PiKayz/Group16-DevNexus/issues/42) | Htet Aung Shine | `feature/country-reports` |
 | 5 | country reports — top n continent | [#43](https://github.com/PiKayz/Group16-DevNexus/issues/43) | Htet Aung Shine | `feature/country-reports` |
 | 6 | country reports — top n region | [#44](https://github.com/PiKayz/Group16-DevNexus/issues/44) | Htet Aung Shine | `feature/country-reports` |
-| 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports` |
-| 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports` |
-| 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports` |
-| 10 | city reports — all country | [#47](https://github.com/PiKayz/Group16-DevNexus/issues/47) | Htet Aung Lin | `feature/city-reports` |
-| 11 | city reports — all district | [#49](https://github.com/PiKayz/Group16-DevNexus/issues/49) | Htet Aung Lin | `feature/city-reports` |
-| 12 | city reports — top n world | [#50](https://github.com/PiKayz/Group16-DevNexus/issues/50) | Win Aung | `feature/city-reports` |
-| 13 | city reports — top n continent | [#51](https://github.com/PiKayz/Group16-DevNexus/issues/51) | Win Aung | `feature/city-reports` |
-| 14 | city reports — top n region | [#52](https://github.com/PiKayz/Group16-DevNexus/issues/52) | Win Aung | `feature/city-reports` |
-| 15 | city reports — top n country | [#53](https://github.com/PiKayz/Group16-DevNexus/issues/53) | Win Aung | `feature/city-reports` |
-| 16 | city reports — top n district | [#54](https://github.com/PiKayz/Group16-DevNexus/issues/54) | Win Aung | `feature/city-reports` |
+| 7 | city reports — all world | [#45](https://github.com/PiKayz/Group16-DevNexus/issues/45) | Htet Aung Lin | `feature/city-reports-htet-aung-lin` |
+| 8 | city reports — all continent | [#46](https://github.com/PiKayz/Group16-DevNexus/issues/46) | Htet Aung Lin | `feature/city-reports-htet-aung-lin` |
+| 9 | city reports — all region | [#48](https://github.com/PiKayz/Group16-DevNexus/issues/48) | Htet Aung Lin | `feature/city-reports-htet-aung-lin` |
+| 10 | city reports — all country | [#47](https://github.com/PiKayz/Group16-DevNexus/issues/47) | Htet Aung Lin | `feature/city-reports-htet-aung-lin` |
+| 11 | city reports — all district | [#49](https://github.com/PiKayz/Group16-DevNexus/issues/49) | Htet Aung Lin | `feature/city-reports-htet-aung-lin` |
+| 12 | city reports — top n world | [#50](https://github.com/PiKayz/Group16-DevNexus/issues/50) | Win Aung | `feature/city-reports-win-aung` |
+| 13 | city reports — top n continent | [#51](https://github.com/PiKayz/Group16-DevNexus/issues/51) | Win Aung | `feature/city-reports-win-aung` |
+| 14 | city reports — top n region | [#52](https://github.com/PiKayz/Group16-DevNexus/issues/52) | Win Aung | `feature/city-reports-win-aung` |
+| 15 | city reports — top n country | [#53](https://github.com/PiKayz/Group16-DevNexus/issues/53) | Win Aung | `feature/city-reports-win-aung` |
+| 16 | city reports — top n district | [#54](https://github.com/PiKayz/Group16-DevNexus/issues/54) | Win Aung | `feature/city-reports-win-aung` |
 | 17 | capital reports — all world | [#55](https://github.com/PiKayz/Group16-DevNexus/issues/55) | Hein Phyo | `feature/capital-reports` |
 | 18 | capital reports — all continent | [#56](https://github.com/PiKayz/Group16-DevNexus/issues/56) | Hein Phyo | `feature/capital-reports` |
 | 19 | capital reports — all region | [#57](https://github.com/PiKayz/Group16-DevNexus/issues/57) | Hein Phyo | `feature/capital-reports` |
@@ -96,25 +97,26 @@ Han Htal Sein (`PiKayz`) is the repository controller and final merge operator. 
 | Feature branch | Assigned developers | Currently permitted to update |
 | --- | --- | --- |
 | `feature/country-reports` | Htet Aung Shine | htetaungshine572005-pixel and PiKayz |
-| `feature/city-reports` | Htet Aung Lin and Win Aung | 40870386-HtetAungLin, wina23490-spec and PiKayz |
+| `feature/city-reports-htet-aung-lin` | Htet Aung Lin | 40870386-HtetAungLin and PiKayz |
+| `feature/city-reports-win-aung` | Win Aung | wina23490-spec and PiKayz |
 | `feature/capital-reports` | Hein Phyo | Fineshit-fys and PiKayz |
 | `feature/population-breakdowns` | Han Htal Sein | PiKayz |
 | `feature/population-totals` | Khaine Zaw Hein | KhaineZawHein and PiKayz |
 | `feature/language-reports` | Win Aung | wina23490-spec and PiKayz |
 
-**Win Aung access confirmed:** `wina23490-spec` has repository write access and is permitted to update `feature/city-reports` and `feature/language-reports`. Requirements 12–16 (issues #50–54) and requirement 32 (issue #70) are assigned to that account. Han retains repository control and final PR merge permission.
+**Win Aung access confirmed:** `wina23490-spec` has repository write access and is permitted to update `feature/city-reports-win-aung` and `feature/language-reports`. Requirements 12–16 (issues #50–54) and requirement 32 (issue #70) are assigned to that account. Han retains repository control and final PR merge permission.
 
 ### Rules enforced by GitHub
 
-- Six active ownership rulesets restrict updates of each category branch to its permitted developers and Han.
-- A separate rule blocks deletion and force pushes on all six feature branches, including for their owners.
+- Branch ownership restrictions allow assigned developers and Han to update their working branches, including the separate city-report branches.
+- A separate rule blocks deletion and force pushes on feature branches, including for their owners.
 - `main`, `develop` and `release` require a Pull Request and at least one approving review. New reviewable commits dismiss stale approvals, and review conversations must be resolved.
 - A separate merge-control rule restricts updates of those three integration branches to PiKayz, with bypass allowed for Pull Requests only. Han must use the PR merge flow; direct command-line pushes are blocked.
 - The mandatory PR/review rule has no bypass actors. Han's permission in the merge-control rule does not bypass the separate review rule. Force pushes and deletion of the integration branches are blocked.
 
 ### Before requesting a merge
 
-1. Work on the assigned feature branch and coordinate with the other developer if the city branch is shared.
+1. Work on the assigned feature branch and coordinate changes to shared Java files before integration.
 2. Update from the latest develop, run the relevant tests and Docker Compose, and push the feature branch.
 3. Open a Pull Request with base `develop` and compare set to the feature branch. For release changes, Han coordinates the PRs between develop, release and main.
 4. Include the report requirements, linked issues, changes made, test results and output evidence in the PR description. Request review from `PiKayz` for another member's PR.
@@ -136,3 +138,29 @@ Use the [GitHub Project](https://github.com/users/PiKayz/projects/1) for the Pro
 Record the actual start and end dates on the Project. Sprint assignments and dates are to be agreed by the team, rather than inferred from this allocation. Keep Wiki ownership, issue Assignees and Project status consistent when the team confirms or changes ownership.
 
 This page contains a work plan only. Completed features and individual contribution percentages must be supported by commits, reviewed pull requests, tests and assessment evidence.
+
+## Code of Conduct
+
+This team policy applies to meetings, group communication, issues, code reviews and repository work. It is separate from University assessment regulations.
+
+### Team rules
+
+- Communicate respectfully. Harassment, discrimination, threats and personal attacks are unacceptable.
+- Contribute to agreed tasks, update the project board and report blockers or likely delays promptly. Attend agreed meetings or explain unavoidable absences.
+- Work on assigned branches, preserve other members' contributions and follow the pull request and review process. Do not bypass repository rules. Han coordinates final merges; another collaborator must review a PR authored by Han.
+- Credit work honestly. Do not fabricate commits, tests, report screenshots, completion claims or contribution percentages. Discuss individual contributions using evidence.
+- Review changes constructively, protect account credentials and do not share private personal information in public issues or Wiki pages.
+
+### Reporting concerns
+
+Raise concerns privately with Han Htal Sein (Scrum Master) or Khaine Zaw Hein (Product Owner), using relevant dates, messages, issues or PRs as evidence. If either person is involved, or a concern is serious, contact the module teaching team directly. The member concerned must have an opportunity to respond and explain mitigating circumstances.
+
+### Breaches and consequences
+
+1. **Minor first breach:** discuss the concern and agree corrective action.
+2. **Repeated breach:** record a written warning and an improvement plan with a reasonable review date. Consider workload, time zones, illness and other mitigating circumstances.
+3. **Serious or unresolved breach:** present documented evidence to the module teaching team. Serious concerns may be escalated immediately without waiting for earlier stages.
+
+Only the module teaching team makes the final decision on dismissal from the group. The assessment states that dismissal prevents delivery of the group coursework and results in failure; a dismissed member has one week to appeal to the module team with supporting evidence. The group does not impose fines, independently change academic marks or dismiss a member itself.
+
+This Wiki summary should be reviewed by all six members. A repository CODE_OF_CONDUCT.md can provide the full policy when it is added through the team's review process.
